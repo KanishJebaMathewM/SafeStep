@@ -1,0 +1,13 @@
+{
+  "classes": {
+    "0": "abnormal",
+    "1": "normal"
+  },
+  "description": "Binary DFU classification model. Output is probability of being healthy (0-1). Higher = healthier.",
+  "input_size": [
+    224,
+    224,
+    3
+  ],
+  "output": "sigmoid probability (0 = ulcer, 1 = healthy)"
+}
